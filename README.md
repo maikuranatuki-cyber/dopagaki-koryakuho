@@ -2,6 +2,8 @@
 
 SNSや動画を「なんとなく」開く前に、10秒止まるためのAndroidアプリです。無料です。
 
+## ⬇️ [ここをタップしてAPKをダウンロード](https://github.com/maikuranatuki-cyber/dopagaki-koryakuho/releases/download/v2.9/dopagaki-koryakuho-v2.9.apk)
+
 ## 仕組み
 Instagram、YouTube、TikTok、X、Facebook、Threads、ニコニコを開こうとすると、まず10秒の待ち画面が出ます。待ったあと「開く目的」を書くかチップで選んでOKすると開けます。5分たつと、自分で書いた目的が通知で返ってきます。まだ見ていたら通知はだんだん強くなります（音は出ません）。作業中なら1タップで消せます。
 
