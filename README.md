@@ -1,8 +1,8 @@
-# ドパガキ攻略法（試し公開版 v3.2）
+# ドパガキ攻略法（試し公開版 v3.3）
 
 SNSや動画を「なんとなく」開く前に、10秒止まるためのAndroidアプリです。無料です。
 
-## ⬇️ [ここをタップしてAPKをダウンロード](https://github.com/maikuranatuki-cyber/dopagaki-koryakuho/releases/download/v3.2/dopagaki-koryakuho-v3.2.apk)
+## ⬇️ [ここをタップしてAPKをダウンロード](https://github.com/maikuranatuki-cyber/dopagaki-koryakuho/releases/download/v3.3/dopagaki-koryakuho-v3.3.apk)
 
 ## 仕組み
 Instagram、YouTube、TikTok、X、Facebook、Threads、ニコニコを開こうとすると、まず10秒の待ち画面が出ます。待ったあと「開く目的」を書くかチップで選んでOKすると開けます。5分たつと、自分で書いた目的が通知で返ってきます。まだ見ていたら通知はだんだん強くなります（音は出ません）。作業中なら1タップで消せます。
@@ -24,7 +24,7 @@ Instagram、YouTube、TikTok、X、Facebook、Threads、ニコニコを開こう
 設定タブの「拡張版」を開くと、ブラウザでYouTubeやXなどのサイトを開いた時も止められるようになります（ユーザー補助の許可を使います。判定はドメインだけで、ページの中身は読みません）。制限中にアプリを削除できないようにする「削除防止」もここにあります。
 
 ## インストール方法
-1. [dopagaki-koryakuho-v3.2.apk をダウンロード](https://github.com/maikuranatuki-cyber/dopagaki-koryakuho/releases/download/v3.2/dopagaki-koryakuho-v3.2.apk)
+1. [dopagaki-koryakuho-v3.3.apk をダウンロード](https://github.com/maikuranatuki-cyber/dopagaki-koryakuho/releases/download/v3.3/dopagaki-koryakuho-v3.3.apk)
 2. 開くと「提供元不明のアプリ」の許可を求められるので、許可してインストール
 3. アプリを開いて、セットアップの3つを許可
 4. 拡張版を使う場合は、ユーザー補助で「制限付き設定」が出たら、設定→アプリ→ドパガキ攻略法→右上⋮→「制限付き設定を許可」のあとでONにしてください
